@@ -3,128 +3,153 @@
   "events": [
     {
       "year": "536",
-      "en": "Gothic War: The Byzantine general Belisarius enters Rome unopposed; the Gothic garrison flees the capital.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "गोथिक युद्ध: बाइज़ेंटाइन सेनापति बेलिसारियस बिना विरोध के रोम में प्रवेश करते हैं और गोथ गैरीसन राजधानी छोड़कर भाग जाती है।",
+      "en": "Gothic War: Byzantine general Belisarius enters Rome unopposed; the Gothic garrison flees the capital.",
+      "source": "Wikipedia"
     },
     {
-      "year": "730",
-      "en": "Battle of Marj Ardabil: The Khazars annihilate an Umayyad army and kill its commander, al-Jarrah ibn Abdallah al-Hakami.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1048",
+      "hi": "महान फ़ारसी विद्वान, गणितज्ञ और भारतविद् अल-बिरूनी का निधन; उनकी 'किताब-उल-हिंद' 11वीं सदी के भारत का सबसे विस्तृत विदेशी विवरण है।",
+      "en": "Al-Biruni, the Persian polymath, mathematician and chronicler of India, died; his 'Kitab-ul-Hind' is the most detailed foreign account of 11th-century India.",
+      "source": "Britannica"
     },
     {
-      "year": "1432",
-      "en": "The first battle between the forces of Švitrigaila and Sigismund Kęstutaitis is fought near the town of Ashmyany, launching the most active phase of the Lithuanian Civil War.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1608",
+      "hi": "अंग्रेज़ी कवि जॉन मिल्टन का लंदन में जन्म, जिनका महाकाव्य 'पैराडाइज़ लॉस्ट' अंग्रेज़ी साहित्य का शिखर माना जाता है।",
+      "en": "English poet John Milton, author of the epic 'Paradise Lost', was born in London.",
+      "source": "Wikipedia"
     },
     {
-      "year": "1531",
-      "en": "The Virgin of Guadalupe first appears to Juan Diego at Tepeyac, Mexico City.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1636",
-      "en": "The Qing dynasty of China, led by Emperor Hong Taiji, invades Joseon.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1688",
-      "en": "In one of two substantial military actions in England during the Glorious Revolution, forces loyal to William of Orange were decisively victorious at the Battle of Reading.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1714",
-      "en": "The Ottoman Empire starts the Ottoman–Venetian War of 1714–1718, accusing the Republic of Venice of alleged piracy and support of the Montenegrin independence uprising.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1775",
-      "en": "American Revolutionary War: After their loss in the Battle of Great Bridge, British authorities were forced to evacuate from the Colony of Virginia.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1775",
-      "en": "American Revolutionary War: British troops and Loyalists, misinformed about Patriot militia strength, lose the Battle of Great Bridge, ending British rule in Virginia.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1822",
-      "en": "In a memoir read to the French Academy of Sciences, Augustin-Jean Fresnel coined the terms linear, circular, and elliptical polarization, and reported a direct refraction experiment verifying his theory that optical rotation is a form of birefringence.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1822",
-      "en": "French physicist Augustin-Jean Fresnel, in a memoir read to the Academy of Sciences, coins the terms linear polarization, circular polarization, and elliptical polarization, and reports a direct refraction experiment verifying his theory that optical rotation is a form of birefringence.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1761",
+      "hi": "मराठा साम्राज्य की प्रमुख शासिका और शिवाजी की पुत्रवधू महारानी ताराबाई का सतारा में निधन; उन्होंने औरंगज़ेब के विरुद्ध मराठा प्रतिरोध जीवित रखा।",
+      "en": "Tarabai Bhonsle, the Maratha queen-regent who kept resistance to Aurangzeb alive after her husband Rajaram's death, died at Satara.",
+      "source": "India On This Day"
     },
     {
       "year": "1824",
-      "en": "Patriot forces led by General Antonio José de Sucre defeat a Royalist army in the Battle of Ayacucho, putting an end to the Peruvian War of Independence.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "पेरू के स्वतंत्रता संग्राम का निर्णायक अयाकुचो युद्ध: जनरल एंटोनियो होज़े डे सुक्रे के देशभक्त बलों ने स्पेन समर्थक सेना को हराया।",
+      "en": "Battle of Ayacucho: General Antonio Jose de Sucre's patriot forces defeated the Spanish royalist army, ending Spanish power in Peru and South America.",
+      "source": "Wikipedia"
     },
     {
-      "year": "1835",
-      "en": "Texas Revolution: The Texian Army captures San Antonio following the Siege of Béxar.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1851",
-      "en": "The first YMCA in North America is established in Montreal.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1856",
-      "en": "During the Anglo-Persian War, the Iranian city of Bushehr surrenders to occupying British forces.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1861",
-      "en": "American Civil War: The Joint Committee on the Conduct of the War is established by Congress.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1825",
+      "hi": "1857 के प्रथम स्वतंत्रता संग्राम के प्रमुख क्रांतिकारी राव तुला राम का जन्म (रेवाड़ी, हरियाणा)।",
+      "en": "Rao Tula Ram, a leading revolutionary of the 1857 uprising from Rewari in present-day Haryana, was born.",
+      "source": "India On This Day"
     },
     {
       "year": "1868",
-      "en": "The first traffic lights are installed, outside the Palace of Westminster in London. Resembling railway signals, they use semaphore arms and are illuminated at night by red and green gas lamps.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "लंदन के वेस्टमिंस्टर पैलेस के बाहर दुनिया की पहली ट्रैफ़िक सिग्नल लाइट लगाई गई, जिसमें लाल-हरी गैस लैंप और सेमाफ़ोर भुजाएँ थीं।",
+      "en": "The world's first traffic signal was installed outside the Palace of Westminster in London, using semaphore arms and red and green gas lamps.",
+      "source": "Wikipedia"
     },
     {
-      "year": "1872",
-      "en": "In Louisiana, P. B. S. Pinchback becomes the first African American governor of a U.S. state following the impeachment of Henry C. Warmoth.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1882",
-      "en": "The first edition of the magazine Argosy was published under the title The Golden Argosy as a children's weekly.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1893",
-      "en": "National Assembly bombing by Auguste Vaillant during the Ère des attentats (1892–1894).",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1897",
-      "en": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1905",
-      "en": "In France, a law separating church and state is passed.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1911",
-      "en": "A mine explosion near Briceville, Tennessee, killed 84 miners despite a well-organized rescue effort led by the United States Bureau of Mines.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1911",
-      "en": "A mine explosion near Briceville, Tennessee, kills 84 miners despite rescue efforts led by the United States Bureau of Mines.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1906",
+      "hi": "अमेरिकी कंप्यूटर वैज्ञानिक और नौसेना अधिकारी ग्रेस हॉपर का जन्म; उन्होंने पहला कंपाइलर बनाया और COBOL के विकास में अग्रणी भूमिका निभाई।",
+      "en": "Grace Hopper, the computer scientist and US Navy rear admiral who built the first compiler and helped create COBOL, was born.",
+      "source": "Wikipedia"
     },
     {
       "year": "1914",
-      "en": "World War I: The British-Indian army defeats the Turkish army in the battle of Qurna and successfully captures the town.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "प्रथम विश्व युद्ध में ब्रिटिश-भारतीय सेना ने मेसोपोटामिया (आज का इराक) में तुर्क सेना को हराकर कुर्ना नगर पर कब्ज़ा किया।",
+      "en": "In World War I, a British-Indian force defeated Ottoman troops and captured the town of Qurna in Mesopotamia, modern Iraq.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1917",
+      "hi": "प्रथम विश्व युद्ध में फ़ील्ड मार्शल एलेनबी ने जेरूसलम को ओटोमन साम्राज्य से छीन लिया, जिससे 401 वर्षों का तुर्क शासन समाप्त हुआ।",
+      "en": "Field Marshal Allenby captured Jerusalem from the Ottoman Empire, ending 401 years of Ottoman rule over the city.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1932",
+      "hi": "बंगाली लेखिका और स्त्री-शिक्षा की अग्रणी सुधारक बेगम रोक़ेया सखावत हुसैन का निधन; 'सुल्तानाज़ ड्रीम' और 'मोतीचूर' उनकी प्रसिद्ध रचनाएँ हैं।",
+      "en": "Begum Rokeya Sakhawat Hossain, the Bengali writer and pioneer of women's education, died; her works include 'Sultana's Dream' and 'Motichur'.",
+      "source": "India Online Pages"
+    },
+    {
+      "year": "1941",
+      "hi": "द्वितीय विश्व युद्ध: चीन, क्यूबा, ग्वाटेमाला और फ़िलीपींस ने जापान व जर्मनी के विरुद्ध युद्ध की घोषणा की; हिटलर ने अमेरिकी जहाज़ों को डुबोने का आदेश दिया।",
+      "en": "World War II: China, Cuba, Guatemala and the Philippines declared war on Japan and Germany, and Hitler ordered attacks on US ships days before declaring war on America.",
+      "source": "New York Times archive"
+    },
+    {
+      "year": "1942",
+      "hi": "चीन में भारतीय चिकित्सा मिशन के सदस्य डॉ. द्वारकानाथ कोटणीस का निधन; जापान के विरुद्ध युद्ध में घायलों की सेवा करते हुए उन्होंने अपना जीवन दिया।",
+      "en": "Dr Dwarkanath Kotnis of the Indian medical mission to China died while serving the wounded in the war against Japan; he is remembered as a symbol of India-China friendship.",
+      "source": "India On This Day"
+    },
+    {
+      "year": "1945",
+      "hi": "हिंदी फ़िल्मों के जाने-माने अभिनेता और राजनेता शत्रुघ्न सिन्हा का जन्म पटना, बिहार में हुआ।",
+      "en": "Actor and politician Shatrughan Sinha, known in Hindi cinema as 'Bihari Babu', was born in Patna, Bihar.",
+      "source": "Jagran Josh"
+    },
+    {
+      "year": "1946",
+      "hi": "भारत की संविधान सभा की पहली बैठक नई दिल्ली के कॉन्स्टिट्यूशन हॉल में हुई; डॉ. सच्चिदानंद सिन्हा अस्थायी अध्यक्ष चुने गए और मुस्लिम लीग ने बहिष्कार किया।",
+      "en": "The Constituent Assembly of India met for the first time in New Delhi with Dr Sachchidananda Sinha as temporary chairman; the Muslim League boycotted the session.",
+      "source": "Constituent Assembly Debates, sansad.in"
+    },
+    {
+      "year": "1946",
+      "hi": "कांग्रेस की सबसे लंबे समय तक अध्यक्ष रहीं राजनीतिज्ञ सोनिया गांधी का जन्म लुसियाना, इटली में हुआ।",
+      "en": "Sonia Gandhi, the longest-serving president of the Indian National Congress, was born in Lusiana, Italy.",
+      "source": "Jagran Josh"
+    },
+    {
+      "year": "1948",
+      "hi": "संयुक्त राष्ट्र महासभा ने पेरिस में नरसंहार (जेनोसाइड) अपराधों की रोकथाम और दंड पर कन्वेंशन सर्वसम्मति से स्वीकार किया।",
+      "en": "The UN General Assembly in Paris unanimously adopted the Convention on the Prevention and Punishment of the Crime of Genocide.",
+      "source": "United Nations"
+    },
+    {
+      "year": "1961",
+      "hi": "तंगान्यिका (आज के तंज़ानिया का मुख्य भूभाग) ब्रिटेन से स्वतंत्र हुआ; 1964 में ज़ांज़ीबार के साथ विलय से तंज़ानिया बना।",
+      "en": "Tanganyika gained independence from Britain; its union with Zanzibar in 1964 created Tanzania.",
+      "source": "timeanddate.com"
+    },
+    {
+      "year": "1968",
+      "hi": "डगलस एंगेलबार्ट के 'मदर ऑफ़ ऑल डेमो' में कंप्यूटर माउस, हाइपरटेक्स्ट और बिटमैप ग्राफ़िकल यूज़र इंटरफ़ेस पहली बार सार्वजनिक रूप से प्रदर्शित हुए।",
+      "en": "Douglas Engelbart's 'Mother of All Demos' publicly debuted the computer mouse, hypertext and the bitmapped graphical user interface.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1971",
+      "hi": "भारत-पाक युद्ध में पाकिस्तानी पनडुब्बी ने आईएनएस खुकरी को डुबोया; कैप्टन महेंद्रनाथ मुल्ला जहाज़ नहीं छोड़ा और शहीद हुए, मरणोपरांत महावीर चक्र मिला।",
+      "en": "During the India-Pakistan war a Pakistani submarine sank INS Khukri; Captain Mahendranath Mulla went down with his ship and was awarded the Maha Vir Chakra posthumously.",
+      "source": "Indian Navy"
+    },
+    {
+      "year": "1971",
+      "hi": "भारतीय वायुसेना ने पूर्वी पाकिस्तान में भारतीय सेना की इकाइयों की हवाई ड्रॉप की, पाकिस्तानी रक्षा व्यवस्था को दरकिनार करते हुए।",
+      "en": "The Indian Air Force air-dropped Indian Army units in East Pakistan, bypassing Pakistani defences during the 1971 war.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1979",
+      "hi": "विश्व स्वास्थ्य संगठन ने चेचक (स्मॉलपॉक्स) के पूर्ण उन्मूलन को प्रमाणित किया — मानव इतिहास में पूरी तरह समाप्त किया गया पहला रोग।",
+      "en": "The World Health Organization certified the eradication of smallpox, the first human disease wiped out worldwide.",
+      "source": "WHO"
+    },
+    {
+      "year": "1987",
+      "hi": "गाज़ा पट्टी और वेस्ट बैंक में इज़रायली कब्ज़े के विरुद्ध पहला फ़िलिस्तीनी इंतिफ़ादा (जन-विद्रोह) शुरू हुआ।",
+      "en": "The First Intifada, a mass Palestinian uprising against Israeli occupation, began in the Gaza Strip and the West Bank.",
+      "source": "UPI / Wikipedia"
+    },
+    {
+      "year": "2016",
+      "hi": "दक्षिण कोरिया की नेशनल असेंबली ने भ्रष्टाचार घोटाले के बीच राष्ट्रपति पार्क ग्यून-हे पर महाभियोग लगाया।",
+      "en": "South Korea's National Assembly impeached President Park Geun-hye amid a corruption scandal.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "2019",
+      "hi": "न्यूज़ीलैंड के व्हाकारी/व्हाइट आइलैंड ज्वालामुखी में अचानक विस्फोट हुआ, जिसमें 22 लोगों की मृत्यु और 25 घायल हुए।",
+      "en": "A sudden eruption on New Zealand's Whakaari/White Island killed 22 people and injured 25.",
+      "source": "Wikipedia"
     }
   ]
 }
