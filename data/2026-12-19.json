@@ -1,130 +1,155 @@
 {
-  "date": "2026-12-19",
-  "events": [
-    {
-      "year": "653",
-      "en": "Pope Martin I, having been abducted by Byzantine authorities from Rome for his opposition to Monothelitism, is tried in Constantinople.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1154",
-      "en": "Henry II (depicted) was crowned king of England in Westminster Abbey, London.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1154",
-      "en": "Henry II of England is crowned at Westminster Abbey.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1187",
-      "en": "Pope Clement III is elected.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1490",
-      "en": "Anne, Duchess of Brittany, is married to Maximilian I, Holy Roman Emperor by proxy.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1562",
-      "en": "The Battle of Dreux takes place during the French Wars of Religion.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1606",
-      "en": "The ships Susan Constant, Godspeed, and Discovery depart England carrying settlers who founded, at Jamestown, Virginia, the first of the thirteen colonies that became the United States.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1675",
-      "en": "The Great Swamp Fight, a pivotal battle in King Philip's War, gives the English settlers a bitterly won victory.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1688",
-      "en": "Glorious Revolution: Williamite forces defeat Jacobites at Battle of Reading, forcing James II to flee England.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1776",
-      "en": "Thomas Paine published the first of a series of pamphlets titled The American Crisis, opening with the line: \"These are the times that try men's souls.\"",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1776",
-      "en": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\".",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1777",
-      "en": "American Revolutionary War: George Washington's Continental Army goes into winter quarters at Valley Forge, Pennsylvania.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1783",
-      "en": "William Pitt the Younger becomes the youngest Prime Minister of the United Kingdom at 24.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1793",
-      "en": "War of the First Coalition: The Siege of Toulon ends when Napoleon's French artillery forces the British to abandon the city, securing southern France from invasion.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1796",
-      "en": "French Revolutionary Wars: Two British frigates under Commodore Horatio Nelson and two Spanish frigates under Commodore Don Jacobo Stuart engage in battle off the coast of Murcia.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1828",
-      "en": "Nullification crisis: American vice president John C. Calhoun's South Carolina Exposition and Protest, written to protest the Tariff of Abominations, was presented to the South Carolina House of Representatives.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1828",
-      "en": "Vice President of the United States John C. Calhoun sparks the Nullification Crisis when he anonymously publishes the South Carolina Exposition and Protest, protesting the Tariff of 1828.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1843",
-      "en": "A Christmas Carol, a novella by Charles Dickens about the miser Ebenezer Scrooge and his transformation after being visited by ghosts, was published.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1900",
-      "en": "Hopetoun Blunder: The first Governor-General of Australia John Hope, 7th Earl of Hopetoun, appoints Sir William Lyne premier of the new state of New South Wales, but he is unable to persuade other colonial politicians to join his government and is forced to resign.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1900",
-      "en": "French parliament votes amnesty for all involved in scandalous army treason trial known as Dreyfus affair.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1907",
-      "en": "Two hundred thirty-nine coal miners die in the Darr Mine Disaster in Jacobs Creek, Pennsylvania.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1912",
-      "en": "William Van Schaick, captain of the paddle steamer General Slocum which caught fire and killed over one thousand people, is pardoned by U.S. President William Howard Taft after 3+1⁄2 years in Sing Sing prison.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1920",
-      "en": "King Constantine I is restored as King of the Hellenes after the death of his son Alexander of Greece and a plebiscite.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1924",
-      "en": "The last Rolls-Royce Silver Ghost is sold in London, England.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1924",
-      "en": "German serial killer Fritz Haarmann is sentenced to death for a series of murders.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    }
-  ]
+ "date": "2026-12-19",
+ "events": [
+  {
+   "year": "1154",
+   "hi": "हेनरी द्वितीय का इंग्लैंड के राजा के रूप में वेस्टमिंस्टर ऐबी में राज्याभिषेक हुआ।",
+   "en": "Henry II was crowned King of England at Westminster Abbey.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1783",
+   "hi": "विलियम पिट (यंगर) 24 वर्ष की आयु में ब्रिटेन के सबसे युवा प्रधानमंत्री बने।",
+   "en": "William Pitt the Younger became Britain's youngest Prime Minister at the age of 24.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1793",
+   "hi": "टूलॉन की घेराबंदी नेपोलियन की तोपखाने वाली कार्रवाई से समाप्त हुई और ब्रिटिश सेना को पीछे हटना पड़ा; इसे नेपोलियन के उदय की शुरुआत माना जाता है।",
+   "en": "The Siege of Toulon ended as Napoleon's artillery forced the British to abandon the city — a turning point in his rise.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1843",
+   "hi": "चार्ल्स डिकेंस का प्रसिद्ध उपन्यास 'ए क्रिसमस कैरोल' प्रकाशित हुआ।",
+   "en": "Charles Dickens's 'A Christmas Carol' was published.",
+   "source": "On This Day / History.com"
+  },
+  {
+   "year": "1848",
+   "hi": "'विदरिंग हाइट्स' की लेखिका एमिली ब्रोंटे का 30 वर्ष की आयु में तपेदिक से निधन हुआ।",
+   "en": "Emily Bronte, author of 'Wuthering Heights', died of tuberculosis at 30.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1851",
+   "hi": "मशहूर अंग्रेज़ परिदृश्य चित्रकार जे. एम. डब्ल्यू. टर्नर का निधन हुआ।",
+   "en": "The English landscape painter J. M. W. Turner died.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1906",
+   "hi": "सोवियत संघ के दीर्घकालिक नेता लियोनिद ब्रेझनेव का जन्म हुआ।",
+   "en": "Leonid Brezhnev, the long-serving leader of the Soviet Union, was born.",
+   "source": "timeanddate.com"
+  },
+  {
+   "year": "1915",
+   "hi": "फ्रांसीसी गायिका एदित पियाफ, जिन्हें 'ला विए एन रोज़' के लिए जाना जाता है, का जन्म हुआ।",
+   "en": "French singer Edith Piaf, famous for 'La Vie en Rose', was born in Paris.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1915",
+   "hi": "जर्मन मनोचिकित्सक अलोइस अल्ज़ाइमर, जिनके नाम पर अल्ज़ाइमर रोग है, का निधन हुआ।",
+   "en": "Alois Alzheimer, the German psychiatrist after whom Alzheimer's disease is named, died.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1927",
+   "hi": "काकोरी षड्यंत्र केस में राम प्रसाद बिस्मिल, अशफ़ाक़उल्ला खाँ और रोशन सिंह को अंग्रेज़ सरकार ने फाँसी दी।",
+   "en": "Ram Prasad Bismil, Ashfaqulla Khan and Roshan Singh were hanged by the British for the Kakori conspiracy.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1929",
+   "hi": "कांग्रेस के लाहौर अधिवेशन में 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ और 26 जनवरी 1930 को स्वतंत्रता दिवस मनाने का संकल्प लिया गया।",
+   "en": "At its Lahore session the Indian National Congress adopted the Purna Swaraj resolution, declaring complete independence as its goal.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1932",
+   "hi": "बीबीसी एम्पायर सर्विस, जो आज बीबीसी वर्ल्ड सर्विस है, का प्रसारण शुरू हुआ।",
+   "en": "The BBC Empire Service, today's BBC World Service, began broadcasting.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1934",
+   "hi": "भारत की पहली महिला राष्ट्रपति प्रतिभा पाटिल का जन्म महाराष्ट्र के जलगाँव ज़िले के नदगाँव में हुआ।",
+   "en": "Pratibha Patil, India's first woman President, was born in Nadgaon, Jalgaon district, Maharashtra.",
+   "source": "presidentofindia.gov.in"
+  },
+  {
+   "year": "1941",
+   "hi": "द्वितीय विश्वयुद्ध के दौरान हिटलर ने स्वयं जर्मन सेना (ओकेएच) का कमांडर-इन-चीफ पद संभाल लिया।",
+   "en": "In World War II Hitler appointed himself Commander-in-Chief of the German Army (OKH).",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1946",
+   "hi": "वियतनाम में फ्रांसीसी शासन के विरुद्ध प्रथम इंडोचाइना युद्ध शुरू हुआ।",
+   "en": "The First Indochina War began in Vietnam against French colonial rule.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1953",
+   "hi": "नोबेल विजेता अमेरिकी भौतिकविद् रॉबर्ट मिलिकन, जिन्होंने इलेक्ट्रॉन का आवेश मापा था, का निधन हुआ।",
+   "en": "Robert Millikan, the Nobel-winning physicist who measured the charge of the electron, died.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1958",
+   "hi": "अमेरिकी राष्ट्रपति ड्वाइट आइज़नहावर का क्रिसमस संदेश अंतरिक्ष से प्रसारित हुआ — इतिहास का पहला अंतरिक्ष रेडियो प्रसारण।",
+   "en": "The first radio broadcast from space: US President Dwight Eisenhower's Christmas message.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1961",
+   "hi": "भारत ने पुर्तगाली उपनिवेश दमन और दीव को अपने में मिला लिया।",
+   "en": "India annexed Daman and Diu, ending Portuguese rule there.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1972",
+   "hi": "अपोलो 17 के अंतरिक्ष यात्री प्रशांत महासागर में सुरक्षित उतरे; इसके साथ चंद्रमा पर मानव भेजने का अंतिम अभियान समाप्त हुआ।",
+   "en": "Apollo 17 splashed down safely, ending the Apollo programme and the last crewed mission to the Moon.",
+   "source": "History.com"
+  },
+  {
+   "year": "1974",
+   "hi": "ऑस्ट्रेलिया के महान क्रिकेट कप्तान रिकी पोंटिंग का जन्म हुआ।",
+   "en": "Ricky Ponting, one of cricket's greatest captains, was born in Launceston, Australia.",
+   "source": "timeanddate.com"
+  },
+  {
+   "year": "1984",
+   "hi": "ब्रिटेन और चीन ने बीजिंग में हांगकांग पर संयुक्त घोषणा-पत्र पर हस्ताक्षर किए; 1 जुलाई 1997 को हांगकांग चीन को सौंपा गया।",
+   "en": "Britain and China signed the Sino-British Joint Declaration on Hong Kong, which returned to China on 1 July 1997.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1986",
+   "hi": "सोवियत नेता मिखाइल गोर्बाचोव ने नोबेल शांति पुरस्कार विजेता आंद्रे सखारोव और उनकी पत्नी को गोर्की के निर्वासन से रिहा किया।",
+   "en": "Soviet leader Mikhail Gorbachev released Nobel laureate Andrei Sakharov and his wife from internal exile in Gorky.",
+   "source": "Wikipedia"
+  },
+  {
+   "year": "1998",
+   "hi": "अमेरिकी प्रतिनिधि सभा ने राष्ट्रपति बिल क्लिंटन के विरुद्ध महाभियोग की कार्यवाही शुरू की; वे ऐसा सामना करने वाले दूसरे अमेरिकी राष्ट्रपति बने।",
+   "en": "The US House of Representatives impeached President Bill Clinton — the second US president to be impeached.",
+   "source": "History.com"
+  },
+  {
+   "year": "2012",
+   "hi": "पार्क ग्यून-हे दक्षिण कोरिया की पहली महिला राष्ट्रपति चुनी गईं।",
+   "en": "Park Geun-hye was elected as South Korea's first woman president.",
+   "source": "timeanddate.com"
+  },
+  {
+   "year": "2013",
+   "hi": "यूरोपीय अंतरिक्ष एजेंसी ने एक अरब तारों का नक्शा बनाने के लिए 'गैया' अंतरिक्ष दूरबीन प्रक्षेपित की।",
+   "en": "The European Space Agency launched the Gaia space telescope to map a billion stars of the Milky Way.",
+   "source": "Wikipedia"
+  }
+ ]
 }
