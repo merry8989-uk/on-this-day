@@ -1,130 +1,155 @@
 {
-  "date": "2026-12-22",
-  "events": [
-    {
-      "year": "69",
-      "en": "Vespasian is proclaimed Emperor of Rome; his predecessor, Vitellius, attempts to abdicate but is captured and killed at the Gemonian stairs.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "401",
-      "en": "Pope Innocent I began his papacy, succeeding Anastasius I.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "401",
-      "en": "Election of Pope Innocent I following the death of pope Anastasius I a couple of days earlier.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "856",
-      "en": "An earthquake with an estimated magnitude of 7.9 struck the eastern Alborz mountains in Persia, causing an estimated 200,000 deaths.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "856",
-      "en": "Damghan earthquake: An earthquake near the Persian city of Damghan kills an estimated 200,000 people, the sixth deadliest earthquake in recorded history.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "880",
-      "en": "Luoyang, eastern capital of the Tang dynasty, is captured by rebel leader Huang Chao during the reign of Emperor Xizong.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1135",
-      "en": "Three weeks after the death of King Henry I of England, Stephen of Blois claims the throne and is privately crowned King of England, beginning the English Anarchy.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1216",
-      "en": "Pope Honorius III approves the Dominican Order through the papal bull of confirmation Religiosam vitam.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1299",
-      "en": "A Ilkhanid army defeats a Mamluk army under sultan Al-Nasir Muhammad in the battle of Wadi al-Khaznadar.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1489",
-      "en": "The forces of the Catholic Monarchs, Ferdinand and Isabella, take control of Almería from the Nasrid ruler of Granada, Muhammad XI.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1636",
-      "en": "Election of Ferdinand III as king of the Romans at Regensburg.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1769",
-      "en": "Sino-Burmese War: The war ends with the Qing dynasty withdrawing from Burma forever.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1788",
-      "en": "Nguyễn Huệ proclaims himself Emperor Quang Trung, in effect abolishing on his own the Lê dynasty.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1790",
-      "en": "The Turkish fortress of Izmail is stormed and captured by Alexander Suvorov and his Russian armies.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1807",
-      "en": "In an effort to avoid engaging in the Napoleonic Wars, the United States Congress passed the Embargo Act, forbidding American ships from engaging in trade with foreign nations.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1807",
-      "en": "The Embargo Act, forbidding trade with all foreign countries, is passed by the U.S. Congress at the urging of President Thomas Jefferson.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1808",
-      "en": "Ludwig van Beethoven conducts and performs in concert at the Theater an der Wien, Vienna, with the premiere of his Fifth Symphony, Sixth Symphony, Fourth Piano Concerto and Choral Fantasy.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1825",
-      "en": "The Library of Congress in Washington, D.C., burns.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1851",
-      "en": "India's first freight train is operated in Roorkee, to transport material for the construction of the Ganges Canal.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1864",
-      "en": "American Civil War: Savannah, Georgia, falls to the Union's Army of the Tennessee, and General Sherman tells President Abraham Lincoln: \"I beg to present you as a Christmas gift the city of Savannah\".",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1885",
-      "en": "Itō Hirobumi, a samurai from Chōshū, became the first prime minister of Japan.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1885",
-      "en": "Itō Hirobumi, a samurai, becomes the first Prime Minister of Japan.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1888",
-      "en": "The Christmas Meeting of 1888, considered to be the official start of the Faroese independence movement.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1890",
-      "en": "Cornwallis Valley Railway begins operation between Kentville and Kingsport, Nova Scotia.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1891",
-      "en": "Asteroid 323 Brucia becomes the first asteroid discovered using photography.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    }
-  ]
+ "date": "2026-12-22",
+ "events": [
+  {
+   "year": "69",
+   "hi": "वेस्पासियन को रोम का सम्राट घोषित किया गया; उनके प्रतिद्वंद्वी विटेलियस को जेमोनियन सीढ़ियों पर पकड़कर मार डाला गया, जिससे 'चार सम्राटों का वर्ष' समाप्त हो गया।",
+   "en": "Vespasian is proclaimed Emperor of Rome; his rival Vitellius is captured and killed at the Gemonian stairs, ending the Year of the Four Emperors.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "856",
+   "hi": "फारस में दम्घान भूकंप से अनुमानित 2,00,000 लोग मारे गए, जो दर्ज इतिहास के सबसे घातक भूकंपों में से एक है।",
+   "en": "The Damghan earthquake in Persia kills an estimated 200,000 people, one of the deadliest earthquakes in recorded history.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1216",
+   "hi": "पोप होनोरियस तृतीय ने पापल बुल 'रेलिजियोसम वीतम' से डोमिनिकन ऑर्डर को मान्यता दी, जिससे संत डोमिनिक द्वारा स्थापित 'ऑर्डर ऑफ प्रीचर्स' को औपचारिक दर्जा मिला।",
+   "en": "Pope Honorius III approves the Dominican Order through the papal bull Religiosam vitam, formally recognising the Order of Preachers founded by Saint Dominic.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1639",
+   "hi": "फ्रांसीसी नाटककार जीन रासीन, जिन्होंने 'फेद्र' और 'अथाली' लिखी, का जन्म ला फेर्ते-मिलों में हुआ।",
+   "en": "Jean Racine, the French dramatist who wrote Phedre and Athalie, is born in La Ferte-Milon.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1690",
+   "hi": "मणिपुरी राजा मेइडिंगनु पाम्हेइबा का जन्म हुआ, जिन्होंने बाद में गरीब नवाज़ नाम लिया और मणिपुर में वैष्णव धर्म का प्रसार किया।",
+   "en": "Meidingnu Pamheiba, the Manipuri king who later took the name Gharib Nawaz and promoted Vaishnavism in Manipur, is born.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1808",
+   "hi": "बीथोवेन ने वियना के थिएटर ऐन डेर वीन में अपनी पाँचवीं और छठी सिम्फनी तथा चौथा पियानो कंसर्टो पेश किया, वह भी एक ही लंबे कॉन्सर्ट में।",
+   "en": "Beethoven premieres his Fifth and Sixth Symphonies and the Fourth Piano Concerto at the Theater an der Wien in Vienna, all in one marathon concert.",
+   "source": "HISTORY"
+  },
+  {
+   "year": "1851",
+   "hi": "भारत की पहली मालगाड़ी रुड़की से चली; इसमें गंगा नहर के निर्माण के लिए मिट्टी और सामग्री ले जाई गई।",
+   "en": "India's first freight (goods) train runs from Roorkee, carrying clay and material for the construction of the Ganges Canal.",
+   "source": "Wikipedia; Times of India"
+  },
+  {
+   "year": "1858",
+   "hi": "'ला बोहेम', 'टोस्का' और 'मादामा बटरफ्लाई' के संगीतकार गियाकोमो पुचिनी का जन्म इटली के लुक्का में हुआ।",
+   "en": "Giacomo Puccini, composer of La Boheme, Tosca and Madama Butterfly, is born in Lucca, Italy.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1880",
+   "hi": "जॉर्ज एलियट (मैरी एन इवांस), 'मिडलमार्च' की लेखिका, का 61 वर्ष की आयु में लंदन में निधन हुआ।",
+   "en": "George Eliot, the pen name of Mary Ann Evans and author of Middlemarch, dies in London at the age of 61.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1885",
+   "hi": "पूर्व समुराई इतो हिरोबुमी जापान के पहले प्रधानमंत्री बने।",
+   "en": "Ito Hirobumi, a former samurai, becomes the first Prime Minister of Japan.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1887",
+   "hi": "इरोड और कुंभकोणम के स्वयं-शिक्षित गणितीय प्रतिभा श्रीनिवास रामानुजन का जन्म हुआ; उनका जन्मदिन अब भारत के राष्ट्रीय गणित दिवस के रूप में मनाया जाता है।",
+   "en": "Srinivasa Ramanujan, the self-taught mathematical genius of Erode and Kumbakonam, is born; his birthday is now observed as India's National Mathematics Day.",
+   "source": "Wikipedia; Indian Express"
+  },
+  {
+   "year": "1894",
+   "hi": "फ्रांस में ड्रेफस मामला शुरू हुआ, जब यहूदी सेना अधिकारी अल्फ्रेड ड्रेफस को गलत तरीके से राजद्रोह का दोषी ठहराया गया।",
+   "en": "The Dreyfus affair begins in France when Alfred Dreyfus, a Jewish army officer, is wrongly convicted of treason.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1921",
+   "hi": "शांतिनिकेतन में रवींद्रनाथ टैगोर द्वारा स्थापित संस्था विश्वभारती एक कॉलेज के रूप में खुली।",
+   "en": "Visva-Bharati, the institution founded by Rabindranath Tagore at Santiniketan, opens as a college.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1939",
+   "hi": "मुहम्मद अली जिन्ना के आह्वान पर अखिल भारतीय मुस्लिम लीग ने 'मुक्ति दिवस' (Day of Deliverance) मनाया, क्योंकि कांग्रेस मंत्रालयों ने बिना परामर्श के भारत को द्वितीय विश्वयुद्ध में धकेले जाने के विरोध में इस्तीफे दे दिए थे।",
+   "en": "On Muhammad Ali Jinnah's call, the All-India Muslim League observes a 'Day of Deliverance' to mark the resignation of the Congress ministries after India was dragged into the Second World War without consultation.",
+   "source": "Wikipedia; Banglapedia"
+  },
+  {
+   "year": "1942",
+   "hi": "एडॉल्फ हिटलर ने V-2 रॉकेट को हथियार के रूप में विकसित करने के आदेश पर हस्ताक्षर किए।",
+   "en": "Adolf Hitler signs the order to develop the V-2 rocket as a weapon.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1943",
+   "hi": "'द टेल ऑफ पीटर रैबिट' की लेखिका और चित्रकार बीट्रिक्स पॉटर का 77 वर्ष की आयु में निधन हुआ।",
+   "en": "Beatrix Potter, author and illustrator of The Tale of Peter Rabbit, dies at the age of 77.",
+   "source": "On This Day"
+  },
+  {
+   "year": "1944",
+   "hi": "बैटल ऑफ द बुल्ज के दौरान बास्तोन में अमेरिकी ब्रिगेडियर जनरल एंथनी मैकऑलिफ ने जर्मन आत्मसमर्पण की माँग का जवाब एक ही शब्द 'Nuts!' देकर दिया।",
+   "en": "During the Battle of the Bulge, US Brigadier General Anthony McAuliffe answers a German surrender demand at Bastogne with the single word 'Nuts!'.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1944",
+   "hi": "इंडोचीन पर जापानी कब्जे का विरोध करने के लिए वियतनाम की पीपुल्स आर्मी (वियतनाम पीपुल्स आर्मी) का गठन हुआ।",
+   "en": "The People's Army of Vietnam (Vietnam People's Army) is formed to resist the Japanese occupation of Indochina.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1964",
+   "hi": "लॉकहीड SR-71 ब्लैकबर्ड ने कैलिफोर्निया के पाल्मडेल में अपनी पहली परीक्षण उड़ान भरी।",
+   "en": "The Lockheed SR-71 Blackbird makes its first test flight at Palmdale, California.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1971",
+   "hi": "बर्नार्ड कूशनर और कुछ पत्रकारों ने पेरिस में 'डॉक्टर्स विदाउट बॉर्डर्स' (सीमा रहित चिकित्सक) की स्थापना की।",
+   "en": "Doctors Without Borders (Medecins Sans Frontieres) is founded in Paris by Bernard Kouchner and a group of journalists.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1989",
+   "hi": "बर्लिन का ब्रांडेनबर्ग गेट लगभग 30 वर्षों बाद फिर खुला, जिससे पूर्वी और पश्चिमी जर्मनी का विभाजन प्रभावी रूप से समाप्त हुआ।",
+   "en": "Berlin's Brandenburg Gate reopens after nearly 30 years, effectively ending the division of East and West Germany.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1989",
+   "hi": "रोमानियाई तानाशाह निकोले चाउसेस्कु सत्ता से बेदखल हुए; वे और उनकी पत्नी एलेना हेलीकॉप्टर से बुखारेस्ट भागे और कुछ दिनों बाद उन्हें मृत्युदंड दे दिया गया।",
+   "en": "Romanian dictator Nicolae Ceausescu is overthrown; he and his wife Elena flee Bucharest by helicopter and are executed days later.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "1990",
+   "hi": "पोलैंड के पहले प्रत्यक्ष राष्ट्रपति चुनाव में लेख वालेसा राष्ट्रपति चुने गए।",
+   "en": "Lech Walesa is elected President of Poland in the country's first direct presidential election.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "2001",
+   "hi": "रिचर्ड रीड ने पेरिस से मियामी जा रही अमेरिकन एयरलाइंस की उड़ान 63 में अपने जूतों में छिपाए विस्फोटकों को दागने की कोशिश की।",
+   "en": "Richard Reid tries to detonate explosives hidden in his shoes aboard American Airlines Flight 63 from Paris to Miami.",
+   "source": "Wikipedia – 22 December"
+  },
+  {
+   "year": "2018",
+   "hi": "इंडोनेशिया में अनाक क्राकाटाऊ ज्वालामुखी के फटने से आई सुनामी में कम से कम 430 लोग मारे गए।",
+   "en": "A tsunami triggered by the eruption of the Anak Krakatau volcano in Indonesia kills at least 430 people.",
+   "source": "Wikipedia – 22 December"
+  }
+ ]
 }
