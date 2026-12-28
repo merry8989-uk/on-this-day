@@ -2,129 +2,166 @@
   "date": "2026-12-28",
   "events": [
     {
-      "year": "418",
-      "en": "A papal election begins, resulting in the election of Pope Boniface I.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "457",
-      "en": "Majorian is acclaimed as Western Roman emperor.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "484",
-      "en": "Alaric II (depicted) succeeded his father Euric as King of the Visigoths.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "484",
-      "en": "Alaric II succeeds his father Euric and becomes king of the Visigoths. He establishes his capital at Aire-sur-l'Adour (Southern Gaul).",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "893",
-      "en": "An earthquake destroyed the city of Dvin, Armenia, resulting in about 30,000 casualties.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "893",
-      "en": "An earthquake destroys the city of Dvin, Armenia.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
       "year": "1065",
-      "en": "Westminster Abbey, built by Edward the Confessor as the first Romanesque church in England, was first consecrated.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1065",
-      "en": "Edward the Confessor's Romanesque monastic church at Westminster Abbey is consecrated.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1308",
-      "en": "The reign of Emperor Hanazono of Japan begins.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1478",
-      "en": "A small force of Swiss troops defeats a vastly larger army of the Duchy of Milan in the battle of Giornico.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "इंग्लैंड के राजा एडवर्ड द कन्फ़ेसर द्वारा बनवाए गए वेस्टमिंस्टर ऐबी के गिरजाघर का पहली बार अभिषेक हुआ; यह इंग्लैंड का पहला रोमैनेस्क चर्च था।",
+      "en": "Westminster Abbey, built by King Edward the Confessor as England's first Romanesque church, was consecrated.",
+      "source": "Wikipedia"
     },
     {
       "year": "1612",
-      "en": "Galileo Galilei became the first person to observe the planet Neptune (pictured), although he mistakenly catalogued it as a fixed star.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "गैलीलियो गैलिली ने नेप्च्यून ग्रह को पहली बार देखा, लेकिन उसे एक स्थिर तारा समझ बैठे।",
+      "en": "Galileo Galilei observed the planet Neptune for the first time, but mistook it for a fixed star.",
+      "source": "Wikipedia"
     },
     {
       "year": "1659",
-      "en": "The Marathas defeat the Adilshahi forces in the Battle of Kolhapur.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1688",
-      "en": "William III of Orange enters London with a Dutch army during the 1688 invasion of England.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1767",
-      "en": "Taksin the Great was crowned king of the newly established Thonburi Kingdom at the new capital of Thonburi in present-day Thailand.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1768",
-      "en": "King Taksin's coronation achieved through conquest as a king of Thailand and established Thonburi as a capital.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1795",
-      "en": "Construction of Yonge Street, formerly recognized as the longest street in the world, begins in York, Upper Canada (present-day Toronto).",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1832",
-      "en": "John C. Calhoun becomes the first Vice President of the United States to resign. He resigned after being elected Senator from South Carolina.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1835",
-      "en": "Osceola leads his Seminole warriors in Florida into the Second Seminole War against the United States Army.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1836",
-      "en": "South Australia and Adelaide are founded.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1836",
-      "en": "Spain recognizes the independence of Mexico with the signing of the Santa María–Calatrava Treaty.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1846",
-      "en": "Iowa is admitted as the 29th U.S. state.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1862",
-      "en": "American Civil War: Union forces defeated a Confederate cavalry unit in the Van Buren raid, capturing three steamboats, Confederate troops, and various supplies.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1879",
-      "en": "Tay Bridge disaster: The central part of the Tay Rail Bridge in Dundee, Scotland, United Kingdom collapses as a train passes over it, killing 75.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "कोल्हापुर के युद्ध में मराठों ने आदिलशाही (बीजापुर) की सेना को हराया।",
+      "en": "The Marathas defeated Adilshahi forces of Bijapur in the Battle of Kolhapur.",
+      "source": "Wikipedia"
     },
     {
       "year": "1885",
-      "en": "The Indian National Congress is founded in Bombay Presidency, British India.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "बंबई के गोकुलदास तेजपाल संस्कृत कॉलेज में भारतीय राष्ट्रीय कांग्रेस का पहला अधिवेशन शुरू हुआ — 72 प्रतिनिधि, पहले अध्यक्ष व्योमेश चंद्र बनर्जी।",
+      "en": "The first session of the Indian National Congress opened at Gokuldas Tejpal Sanskrit College, Bombay — 72 delegates, with Womesh Chandra Bonnerjee in the chair.",
+      "source": "INC.in / Wikipedia"
     },
     {
       "year": "1895",
-      "en": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque captured and deposed emperor Gungunhana, in what is now Mozambique.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "पेरिस के ग्रां कैफ़े में ल्यूमियर बंधुओं ने पहली बार टिकट खरीदकर देखने वाले दर्शकों के सामने फ़िल्म दिखाई — इसी दिन को सिनेमा का जन्मदिन कहा जाता है।",
+      "en": "At the Grand Café in Paris, the Lumière brothers held the first paid public film screening — the day now called the birth of cinema.",
+      "source": "UPI Almanac / Wikipedia"
+    },
+    {
+      "year": "1895",
+      "hi": "विल्हेम रोंटगेन ने एक नई किरण की खोज पर अपना शोध-पत्र प्रकाशित किया, जिसे बाद में एक्स-रे कहा गया।",
+      "en": "Wilhelm Röntgen published his paper on a new type of radiation, later known as X-rays.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1896",
+      "hi": "कलकत्ता में कांग्रेस अधिवेशन में रवींद्रनाथ टैगोर ने बंकिमचंद्र चट्टोपाध्याय का 'वंदे मातरम्' पहली बार गाया।",
+      "en": "Rabindranath Tagore sang Bankim Chandra Chattopadhyay's 'Vande Mataram' for the first time at the Congress session in Calcutta.",
+      "source": "Akashvani News / Wikipedia"
+    },
+    {
+      "year": "1908",
+      "hi": "इटली के मेसिना शहर में 7.1 तीव्रता का भूकंप और सुनामी आई; करीब 80,000 लोग मारे गए।",
+      "en": "A magnitude 7.1 earthquake and a tsunami struck Messina in southern Italy, killing about 80,000 people.",
+      "source": "HISTORY / UPI Almanac"
+    },
+    {
+      "year": "1922",
+      "hi": "मार्वल कॉमिक्स के रचयिता स्टैन ली का जन्म न्यूयॉर्क में हुआ।",
+      "en": "Stan Lee, writer-editor and creator of Spider-Man, Iron Man and the Avengers, was born in New York.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1926",
+      "hi": "इंपीरियल एयरवेज़ ने भारत और ब्रिटेन के बीच यात्री और डाक हवाई सेवा शुरू की।",
+      "en": "Imperial Airways began a passenger and mail air service between India and Britain.",
+      "source": "Akashvani News"
+    },
+    {
+      "year": "1928",
+      "hi": "कलकत्ता में भारत की पहली बोलती (टॉकी) फ़िल्म 'मेलोडी ऑफ़ लव' प्रदर्शित हुई।",
+      "en": "India's first talking film, 'Melody of Love', was screened in Calcutta.",
+      "source": "Akashvani News"
+    },
+    {
+      "year": "1932",
+      "hi": "रिलायंस इंडस्ट्रीज़ के संस्थापक धीरूभाई अंबानी का जन्म गुजरात में हुआ।",
+      "en": "Dhirubhai Ambani, founder of Reliance Industries, was born in Gujarat.",
+      "source": "Wikipedia / YourStory"
+    },
+    {
+      "year": "1937",
+      "hi": "टाटा संस के पूर्व अध्यक्ष रतन टाटा का जन्म मुंबई में हुआ।",
+      "en": "Ratan Tata, later chairman of Tata Sons, was born in Mumbai.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1937",
+      "hi": "फ़्रांसीसी संगीतकार मोरिस रावेल का निधन; 'बोलेरो' उनकी सबसे प्रसिद्ध रचना है।",
+      "en": "French composer Maurice Ravel, best known for 'Boléro', died.",
+      "source": "timeanddate.com"
+    },
+    {
+      "year": "1950",
+      "hi": "कोरियाई युद्ध में चीनी सैनिकों ने 38वीं समानांतर रेखा पार कर उत्तर कोरिया की मदद के लिए आगे बढ़ना शुरू किया।",
+      "en": "Chinese troops crossed the 38th Parallel to enter the Korean War on North Korea's side.",
+      "source": "UPI Almanac / Wikipedia"
+    },
+    {
+      "year": "1952",
+      "hi": "भारतीय जनता पार्टी के वरिष्ठ नेता और पूर्व वित्त मंत्री अरुण जेटली का जन्म दिल्ली में हुआ।",
+      "en": "Arun Jaitley, BJP leader and later Union Finance Minister, was born in Delhi.",
+      "source": "YourStory"
+    },
+    {
+      "year": "1969",
+      "hi": "लिनक्स ऑपरेटिंग सिस्टम के जनक लिनस टोरवाल्ड्स का जन्म हेलसिंकी, फ़िनलैंड में हुआ।",
+      "en": "Linus Torvalds, creator of the Linux kernel, was born in Helsinki, Finland.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1973",
+      "hi": "अमेरिकी राष्ट्रपति रिचर्ड निक्सन ने लुप्तप्राय प्रजाति अधिनियम (Endangered Species Act) पर हस्ताक्षर किए।",
+      "en": "US President Richard Nixon signed the Endangered Species Act into law.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1977",
+      "hi": "हिंदी के छायावादी कवि सुमित्रानंदन पंत का निधन हुआ।",
+      "en": "Sumitranandan Pant, a leading poet of Hindi's Chhayavad era, died.",
+      "source": "Wikipedia / YourStory"
+    },
+    {
+      "year": "1983",
+      "hi": "चेन्नई के चेपॉक में सुनील गावस्कर ने वेस्टइंडीज़ के ख़िलाफ़ 30वां टेस्ट शतक लगाकर डॉन ब्रैडमैन का रिकॉर्ड तोड़ा; वे 236* पर नाबाद रहे।",
+      "en": "Sunil Gavaskar scored his 30th Test century at Chepauk, Chennai, going past Don Bradman's record; he finished 236 not out.",
+      "source": "Wisden / ESPNcricinfo"
+    },
+    {
+      "year": "1984",
+      "hi": "राजीव गांधी के नेतृत्व में कांग्रेस ने लोकसभा चुनाव में बड़ी जीत हासिल की।",
+      "en": "The Congress party, led by Rajiv Gandhi, won a landslide in the Lok Sabha elections.",
+      "source": "YourStory"
+    },
+    {
+      "year": "1995",
+      "hi": "भारत का तीसरा रिमोट सेंसिंग उपग्रह IRS-1C रूस के मोलनिया प्रक्षेपण यान से लॉन्च हुआ।",
+      "en": "India's third remote-sensing satellite, IRS-1C, was launched by a Russian Molniya rocket.",
+      "source": "Akashvani News"
+    },
+    {
+      "year": "2000",
+      "hi": "भारत और रूस ने सुखोई-30 MKI लड़ाकू विमानों के लाइसेंस पर उत्पादन का 3 अरब डॉलर का सौदा किया।",
+      "en": "India and Russia signed a $3 billion deal for licensed production of Sukhoi-30 MKI fighter jets.",
+      "source": "Akashvani News"
+    },
+    {
+      "year": "2007",
+      "hi": "नेपाल की अंतरिम संसद ने राजतंत्र समाप्त कर देश को संघीय लोकतांत्रिक गणराज्य बनाने का प्रस्ताव पारित किया।",
+      "en": "Nepal's interim parliament voted to abolish the monarchy and turn the country into a federal democratic republic.",
+      "source": "UPI Almanac"
+    },
+    {
+      "year": "2013",
+      "hi": "आम आदमी पार्टी ने कांग्रेस के समर्थन से दिल्ली में सरकार बनाई; अरविंद केजरीवाल मुख्यमंत्री बने।",
+      "en": "The Aam Aadmi Party formed the Delhi government with Congress support, with Arvind Kejriwal as Chief Minister.",
+      "source": "YourStory"
+    },
+    {
+      "year": "2014",
+      "hi": "इंडोनेशिया की एयरएशिया उड़ान QZ8501 सुराबाया से सिंगापुर जाते समय करीमाता सागर में दुर्घटनाग्रस्त हुई; सवार सभी 162 लोगों की मौत।",
+      "en": "Indonesia AirAsia Flight QZ8501 crashed into the Karimata Strait en route from Surabaya to Singapore, killing all 162 on board.",
+      "source": "Wikipedia / UPI Almanac"
+    },
+    {
+      "year": "2020",
+      "hi": "प्रधानमंत्री मोदी ने दिल्ली मेट्रो की मैजेंटा लाइन पर भारत की पहली बिना ड्राइवर वाली मेट्रो ट्रेन का उद्घाटन किया।",
+      "en": "PM Modi flagged off India's first driverless metro train, on the Delhi Metro's Magenta Line.",
+      "source": "mahendraindianews.com"
     }
   ]
 }
