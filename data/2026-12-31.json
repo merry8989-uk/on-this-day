@@ -3,128 +3,153 @@
   "events": [
     {
       "year": "192",
-      "en": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "406",
-      "en": "Vandals, Alans and Suebians cross the Rhine, beginning an invasion of Gaul.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "535",
-      "en": "Byzantine general Belisarius completes the conquest of Sicily, defeating the Gothic garrison of Palermo (Panormos), and ending his consulship for the year.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "870",
-      "en": "Battle of Englefield: The Vikings clash with ealdorman Æthelwulf of Berkshire. The invaders are driven back to Reading (East Anglia); many Danes are killed.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1105",
-      "en": "Holy Roman Emperor Henry IV is forced to abdicate in favor of his son, Henry V, in Ingelheim.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1225",
-      "en": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái Tông, husband of the last Lý monarch, Lý Chiêu Hoàng, starting the Trần dynasty.[citation needed ]",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1229",
-      "en": "James I the Conqueror, King of Aragon, enters Medina Mayurqa (now known as Palma de Mallorca, Spain), thus consummating the Christian reconquest of the island of Mallorca.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1435",
-      "en": "The Peace of Brześć Kujawski ends the Polish–Teutonic War (1431–1435).",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "रोमन सम्राट कॉमोडस की हत्या हुई; पर्टिनैक्स सिंहासन पर बैठे और 193 के 'पाँच सम्राटों के वर्ष' की शुरुआत हुई।",
+      "en": "Roman emperor Commodus is assassinated; Pertinax succeeds him, beginning the 'Year of the Five Emperors' in 193.",
+      "source": "Wikipedia"
     },
     {
       "year": "1501",
-      "en": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "कन्नानूर का पहला युद्ध शुरू हुआ, जिसमें पुर्तगाली बेड़ा (जोआओ दा नोवा) और कालीकट के ज़मोरीन की नौसेना भिड़ीं; इसे युद्धपोतों को एक पंक्ति (line of battle) में लड़ाने का पहला उदाहरण माना जाता है।",
+      "en": "The First Battle of Cannanore begins between the Portuguese fleet under Joao da Nova and the navy of the Zamorin of Calicut; it is cited as the first naval battle fought in line-of-battle formation.",
+      "source": "Wikipedia"
     },
     {
       "year": "1600",
-      "en": "The British East India Company is chartered.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "इंग्लैंड की महारानी एलिज़ाबेथ प्रथम ने ईस्ट इंडिया कंपनी को शाही चार्टर दिया, जिसने आगे चलकर भारत में कंपनी शासन की नींव रखी।",
+      "en": "Queen Elizabeth I of England grants a royal charter to the English East India Company, which later became a ruling power in India.",
+      "source": "Wikipedia / Britannica"
     },
     {
-      "year": "1660",
-      "en": "James, Duke of York is named Duke of Normandy by Louis XIV of France.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1802",
+      "hi": "पेशवा बाजीराव द्वितीय ने ब्रिटिश ईस्ट इंडिया कंपनी के साथ बेसीन की संधि पर हस्ताक्षर किए; सहायक संधि के तहत ब्रिटिश संरक्षण स्वीकारने से मराठा स्वतंत्रता कमज़ोर हुई और दूसरा आंग्ल-मराठा युद्ध हुआ।",
+      "en": "Peshwa Baji Rao II signs the Treaty of Bassein with the British East India Company, accepting British protection under the Subsidiary Alliance; it weakened Maratha independence and led to the Second Anglo-Maratha War.",
+      "source": "Wikipedia / Britannica"
     },
     {
-      "year": "1670",
-      "en": "The expedition of John Narborough leaves Corral Bay, having surveyed the coast and lost four hostages to the Spanish.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1879",
+      "hi": "थॉमस एडिसन ने न्यू जर्सी के मेनलो पार्क में पहली बार सार्वजनिक रूप से इनकैंडिसेंट (तापदीप्त) बल्ब से रोशनी का प्रदर्शन किया।",
+      "en": "Thomas Edison publicly demonstrates incandescent electric lighting for the first time at Menlo Park, New Jersey.",
+      "source": "Wikipedia"
     },
     {
-      "year": "1687",
-      "en": "The first Huguenots set sail from France to the Cape of Good Hope.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1898",
+      "hi": "स्वतंत्रता सेनानी और बाद में बिहार के मुख्यमंत्री रहे कृष्ण बल्लभ सहाय का जन्म शेखपुरा (बिहार) में हुआ।",
+      "en": "Krishna Ballabh Sahay, freedom fighter and later Chief Minister of Bihar, is born in Sheikhpura, Bihar.",
+      "source": "Observer Voice / Wikipedia"
     },
     {
-      "year": "1757",
-      "en": "Empress Elizabeth I of Russia issues her ukase incorporating Königsberg into Russia.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1910",
+      "hi": "जयपुर-अतरौली घराने के प्रसिद्ध हिंदुस्तानी गायक मल्लिकार्जुन मंसूर का जन्म (कर्नाटक); उन्हें पद्म विभूषण से सम्मानित किया गया।",
+      "en": "Mallikarjun Mansur, renowned Hindustani vocalist of the Jaipur-Atrauli gharana, is born in Karnataka; he later received the Padma Vibhushan.",
+      "source": "Observer Voice / Wikipedia"
     },
     {
-      "year": "1759",
-      "en": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin to begin brewing a stout, Guinness.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1925",
+      "hi": "हिंदी के प्रसिद्ध व्यंग्य लेखक श्रीलाल शुक्ल का जन्म (उत्तर प्रदेश); 'राग दरबारी' के लिए उन्हें साहित्य अकादमी और ज्ञानपीठ पुरस्कार मिले।",
+      "en": "Hindi satirist Shrilal Shukla, author of 'Raag Darbari', is born in Uttar Pradesh; he won the Sahitya Akademi Award and the Jnanpith Award.",
+      "source": "Observer Voice / Wikipedia"
     },
     {
-      "year": "1759",
-      "en": "Arthur Guinness signs a 9,000-year lease at £45 per annum and starts brewing Guinness.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1926",
+      "hi": "मराठा इतिहास के शोधकर्ता और 'इतिहासाचार्य' कहे जाने वाले विश्वनाथ काशीनाथ राजवाडे का निधन।",
+      "en": "Vishwanath Kashinath Rajwade, historian known as 'Itihasacharya' for his research on Maratha history, dies.",
+      "source": "Observer Voice"
     },
     {
-      "year": "1775",
-      "en": "American Revolutionary War: At the Battle of Quebec, British forces repulsed an attempt by the Continental Army to capture Quebec City and enlist French Canadian support.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1929",
+      "hi": "कांग्रेस के लाहौर अधिवेशन (अध्यक्ष: जवाहरलाल नेहरू) में 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ और रावी नदी के तट पर मध्यरात्रि तिरंगा फहराया गया; 26 जनवरी 1930 को 'स्वतंत्रता दिवस' मनाने का निर्णय हुआ।",
+      "en": "At the Congress's Lahore session presided over by Jawaharlal Nehru, the 'Purna Swaraj' resolution is adopted and the tricolour is hoisted on the banks of the Ravi at midnight; 26 January 1930 is declared Independence Day.",
+      "source": "Wikipedia / INC records"
     },
     {
-      "year": "1775",
-      "en": "American Revolutionary War: Battle of Quebec: British forces under General Guy Carleton repulse an attack by Continental Army General Richard Montgomery in a snowstorm.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1956",
+      "hi": "स्वतंत्रता सेनानी और पुनर्गठित मध्य प्रदेश के पहले मुख्यमंत्री पंडित रविशंकर शुक्ल का निधन।",
+      "en": "Pandit Ravi Shankar Shukla, freedom fighter and the first Chief Minister of the reorganised Madhya Pradesh, dies.",
+      "source": "Observer Voice / Wikipedia"
     },
     {
-      "year": "1790",
-      "en": "Efimeris, the oldest Greek newspaper of which issues have survived till today, is published for the first time.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1962",
+      "hi": "भारतीय बैडमिंटन खिलाड़ी सैयद मोदी का जन्म; वे भारत के शीर्ष पुरुष एकल खिलाड़ियों में गिने जाते थे।",
+      "en": "Indian badminton player Syed Modi, among the country's top men's singles players, is born.",
+      "source": "Wikipedia"
     },
     {
-      "year": "1796",
-      "en": "The incorporation of Baltimore as a city.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1965",
+      "hi": "वी. पी. मेनन का निधन — सरदार वल्लभभाई पटेल के साथ 562 रियासतों के भारत में विलय में मुख्य भूमिका निभाने वाले सिविल सेवक।",
+      "en": "V. P. Menon, the civil servant who worked with Sardar Patel to integrate 562 princely states into India, dies.",
+      "source": "Wikipedia / BBC"
     },
     {
-      "year": "1831",
-      "en": "Gramercy Park is deeded to New York City.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1968",
+      "hi": "दुनिया के पहले सुपरसोनिक यात्री विमान तुपोलेव टू-144 (Tu-144) ने पहली उड़ान भरी।",
+      "en": "The Tupolev Tu-144, the world's first supersonic passenger airliner, makes its first flight.",
+      "source": "Wikipedia"
     },
     {
-      "year": "1844",
-      "en": "The Philippines skipped this date in order to align the country with the rest of Asia, as the trading interest switched to China, Dutch East Indies and neighboring territories after Mexico gained independence from Spain on 27 September 1821. In the islands, Monday, 30 December 1844 was immediately followed by Wednesday, 1 January 1845.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1984",
+      "hi": "मोहम्मद अज़हरुद्दीन ने कोलकाता के ईडन गार्डन्स में इंग्लैंड के खिलाफ टेस्ट पदार्पण किया और पहली पारी में 110 रन बनाए।",
+      "en": "Mohammad Azharuddin makes his Test debut against England at Eden Gardens, Kolkata, and scores 110 in his first innings.",
+      "source": "ESPNcricinfo / Wikipedia"
     },
     {
-      "year": "1853",
-      "en": "A dinner party is held inside a life-size model of an iguanodon created by Benjamin Waterhouse Hawkins and Sir Richard Owen in south London, England.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1986",
+      "hi": "समाजवादी नेता राज नारायण का निधन; इंदिरा गांधी के विरुद्ध उनकी चुनाव याचिका से 1975 में उनका चुनाव अयोग्य ठहराया गया था, और 1977 में उन्होंने रायबरेली से इंदिरा गांधी को हराया।",
+      "en": "Socialist leader Raj Narain dies; his election petition against Indira Gandhi led the Allahabad High Court to set aside her election in 1975, and he defeated her from Rae Bareli in 1977.",
+      "source": "Observer Voice / Wikipedia"
     },
     {
-      "year": "1857",
-      "en": "Queen Victoria announced the choice of Ottawa , then a small logging town, to be the capital of the British colony of Canada.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1988",
+      "hi": "भारत और पाकिस्तान ने इस्लामाबाद में परमाणु प्रतिष्ठानों और सुविधाओं पर हमले की रोकथाम के समझौते पर हस्ताक्षर किए; यह 27 जनवरी 1991 से लागू हुआ और 1992 से दोनों देश हर 1 जनवरी को परमाणु प्रतिष्ठानों की सूची एक-दूसरे को सौंपते हैं।",
+      "en": "India and Pakistan sign the Agreement on the Prohibition of Attack against Nuclear Installations and Facilities in Islamabad; it came into force on 27 January 1991, and since 1992 the two countries exchange lists of nuclear installations every 1 January.",
+      "source": "MEA / Stimson Center"
     },
     {
-      "year": "1857",
-      "en": "Queen Victoria chooses Ottawa, then a small logging town, as the capital of the Province of Canada.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1991",
+      "hi": "सोवियत संघ के सभी आधिकारिक संस्थानों ने काम करना बंद किया — 26 दिसंबर 1991 को USSR के विघटन के बाद यह उसका औपचारिक अंत था।",
+      "en": "All official Soviet Union institutions cease operations, five days after the USSR was formally dissolved on 26 December 1991.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1992",
+      "hi": "चेकोस्लोवाकिया शांतिपूर्वक विभाजित हुआ — 'वेलवेट डिवोर्स' — और चेक गणराज्य तथा स्लोवाक गणराज्य अस्तित्व में आए।",
+      "en": "Czechoslovakia is peacefully dissolved in the 'Velvet Divorce', creating the Czech Republic and the Slovak Republic.",
+      "source": "Wikipedia"
+    },
+    {
+      "year": "1999",
+      "hi": "इंडियन एयरलाइंस की उड़ान IC-814 का सात दिन पुराना अपहरण कंदहार हवाई अड्डे (अफ़ग़ानिस्तान) पर समाप्त हुआ; 190 बंधक रिहा हुए और भारत ने तीन आतंकवादी छोड़े।",
+      "en": "The seven-day hijacking of Indian Airlines Flight IC-814 ends at Kandahar airport, Afghanistan, with the release of 190 hostages in exchange for three militants.",
+      "source": "Wikipedia / MEA"
+    },
+    {
+      "year": "1999",
+      "hi": "रूस के पहले राष्ट्रपति बोरिस येल्तसिन ने पद से इस्तीफा दिया और व्लादिमीर पुतिन कार्यवाहक राष्ट्रपति बने।",
+      "en": "Boris Yeltsin, Russia's first president, resigns; Prime Minister Vladimir Putin becomes acting president.",
+      "source": "Wikipedia / BBC"
+    },
+    {
+      "year": "2018",
+      "hi": "अभिनेता, हास्य कलाकार और संवाद लेखक कादर खान का कनाडा में 81 वर्ष की आयु में निधन; उन्होंने 300 से अधिक फिल्मों में काम किया।",
+      "en": "Actor, comedian and dialogue writer Kader Khan dies in Canada aged 81; he appeared in more than 300 films.",
+      "source": "Wikipedia / Dainik Jagran"
+    },
+    {
+      "year": "2019",
+      "hi": "चीन के वुहान शहर के स्वास्थ्य आयोग ने अज्ञात कारण के निमोनिया के मामलों की सूचना दी — बाद में इसका कारण नया कोरोनावायरस (COVID-19) निकला; डब्ल्यूएचओ को भी उसी दिन इसकी सूचना दी गई।",
+      "en": "Wuhan's municipal health commission in China reports a cluster of pneumonia cases of unknown cause, later identified as COVID-19; the WHO is informed the same day.",
+      "source": "WHO / Wikipedia"
+    },
+    {
+      "year": "2020",
+      "hi": "विश्व स्वास्थ्य संगठन (WHO) ने COVID-19 के लिए पहली आपातकालीन उपयोग मान्यता (EUL) फाइज़र-बायोएनटेक वैक्सीन को दी।",
+      "en": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine, for the Pfizer-BioNTech vaccine.",
+      "source": "WHO"
+    },
+    {
+      "year": "2022",
+      "hi": "पोप बेनेडिक्ट सोलहवें का वेटिकन सिटी में 95 वर्ष की आयु में निधन; 2013 में उन्होंने त्यागपत्र दिया था — 1415 के बाद त्यागपत्र देने वाले पहले पोप।",
+      "en": "Pope Benedict XVI dies at the Vatican aged 95; he had resigned in 2013, the first pope to do so since 1415.",
+      "source": "Wikipedia / Vatican News"
     }
   ]
 }
