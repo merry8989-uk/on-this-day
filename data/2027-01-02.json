@@ -3,128 +3,165 @@
   "events": [
     {
       "year": "69",
-      "en": "The Roman legions in Germania Superior refuse to swear loyalty to Galba. They rebel and proclaim Vitellius as emperor.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "366",
-      "en": "The Alemanni cross the frozen Rhine in large numbers, invading the Roman Empire.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "533",
-      "en": "Mercurius, a Roman priest, was elected Pope John II; he was likely the first pope to adopt a new name upon elevation to the papacy.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "533",
-      "en": "Mercurius becomes Pope John II, the first pope to adopt a new name upon elevation to the papacy.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1444",
-      "en": "Christian forces defeat the Turks in the battle of Kunovica.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "जर्मेनिया सुपीरियर की रोमन सेनाओं ने सम्राट गैल्बा की निष्ठा की शपथ लेने से इनकार किया और विटेलियस को सम्राट घोषित कर दिया — यह 'वर्ष चार सम्राटों का' (Year of the Four Emperors) की शुरुआत थी।",
+      "en": "The Roman legions in Germania Superior refused to swear loyalty to Emperor Galba and proclaimed Vitellius emperor, beginning the 'Year of the Four Emperors'.",
+      "source": "Wikipedia, January 2"
     },
     {
       "year": "1492",
-      "en": "Reconquista: The Emirate of Granada, the last Moorish stronghold in Spain, surrenders.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "स्पेन के ग्रेनेडा अमीरात ने फर्डिनेंड द्वितीय और इसाबेला प्रथम के सामने आत्मसमर्पण किया; इसी के साथ इबेरियाई प्रायद्वीप में मुस्लिम शासन और रिकॉन्क्विस्टा समाप्त हुआ।",
+      "en": "The Emirate of Granada surrendered to Ferdinand II and Isabella I, ending nearly eight centuries of Muslim rule in Iberia and completing the Reconquista.",
+      "source": "Wikipedia; Britannica"
     },
     {
-      "year": "1680",
-      "en": "Trunajaya rebellion: Amangkurat II of Mataram of Java and his courtiers stabbed Trunajaya to death a week after the rebel leader surrendered to VOC forces.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1680",
-      "en": "Trunajaya rebellion: Amangkurat II of Mataram and his bodyguards execute the rebel leader Trunajaya.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1757",
+      "hi": "रॉबर्ट क्लाइव के नेतृत्व में ब्रिटिश सेनाओं ने नवाब सिराज-उद-दौला से कलकत्ता दोबारा छीना; इसी साल जून में प्लासी का युद्ध हुआ और बंगाल पर ब्रिटिश पकड़ बनी।",
+      "en": "British forces under Robert Clive retook Calcutta from Nawab Siraj-ud-Daulah; the Battle of Plassey followed in June and cemented British power in Bengal.",
+      "source": "India On This Day; Aaj Tak"
     },
     {
       "year": "1776",
-      "en": "Empress Maria Theresa of Austria amends the Constitutio Criminalis Theresiana to include the abolition of torture throughout the Habsburg-ruled countries of Austria and Bohemia.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "ऑस्ट्रिया की महारानी मारिया थेरेसा ने ऑस्ट्रिया और बोहेमिया में न्यायिक यातना (torture) समाप्त करने की घोषणा की।",
+      "en": "Empress Maria Theresa of Austria abolished judicial torture throughout Austria and Bohemia.",
+      "source": "Wikipedia, January 2"
     },
     {
       "year": "1777",
-      "en": "American Revolutionary War: American forces under the command of George Washington repulsed a British attack at the Battle of the Assunpink Creek near Trenton, New Jersey.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1777",
-      "en": "American Revolutionary War: American forces under the command of General George Washington repulse a British attack led by General Charles Cornwallis at the Battle of the Assunpink Creek near Trenton, New Jersey.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "अमेरिकी क्रांति के दौरान जॉर्ज वाशिंगटन की सेना ने ट्रेंटन के पास असुनपिंक क्रीक की लड़ाई में कॉर्नवालिस के ब्रिटिश हमले को विफल किया।",
+      "en": "During the American Revolutionary War, George Washington's army repulsed a British attack under Cornwallis at the Battle of Assunpink Creek near Trenton.",
+      "source": "Wikipedia, January 2"
     },
     {
       "year": "1788",
-      "en": "Georgia becomes the fourth state to ratify the United States Constitution.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1791",
-      "en": "Northwest Indian War: The Big Bottom massacre is committed by Lenape and Wyandot warriors in the Ohio Country, North America.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "जॉर्जिया अमेरिकी संविधान की पुष्टि करने वाला चौथा राज्य बना।",
+      "en": "Georgia became the fourth state to ratify the United States Constitution.",
+      "source": "Wikipedia, January 2"
     },
     {
       "year": "1818",
-      "en": "The British Institution of Civil Engineers is founded by a group of six engineers; Thomas Telford would later become its first president.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "लंदन में छह इंजीनियरों ने ब्रिटिश 'इंस्टीट्यूशन ऑफ सिविल इंजीनियर्स' की स्थापना की; थॉमस टेलफोर्ड इसके पहले अध्यक्ष बने।",
+      "en": "Six engineers founded the British Institution of Civil Engineers in London; Thomas Telford later became its first president.",
+      "source": "Wikipedia, January 2"
     },
     {
-      "year": "1860",
-      "en": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1878",
+      "hi": "केरल के पेरुन्ना गाँव में मन्नथु पद्मनाभन का जन्म हुआ — उन्होंने 1914 में नायर सर्विस सोसाइटी (NSS) की स्थापना की और सामाजिक सुधार, वैकोम सत्याग्रह व गुरुवायूर आंदोलन में सक्रिय भूमिका निभाई।",
+      "en": "Mannathu Padmanabhan, founder of the Nair Service Society (1914) and a leading Kerala social reformer active in the Vaikom Satyagraha and Guruvayur temple-entry movement, was born in Perunna.",
+      "source": "Observer Voice; Times of India"
     },
     {
-      "year": "1863",
-      "en": "American Civil War: The three-day Battle of Stones River ends in a Union victory when the Confederate Army of Tennessee under General Braxton Bragg are repulsed for the final time by the Army of the Cumberland under General William S. Rosecrans.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1865",
-      "en": "Uruguayan War: Brazilian and Colorado Party forces captured the city of Paysandú from its Uruguayan defenders.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1865",
-      "en": "Uruguayan War: The Siege of Paysandú ends as the Brazilians and Coloradans capture Paysandú, Uruguay.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1899",
+      "hi": "स्वामी विवेकानंद के नेतृत्व में रामकृष्ण मिशन के सन्यासी हुगली नदी के किनारे बेलूर मठ में रहने लगे — यह आज रामकृष्ण मठ एवं मिशन का मुख्यालय है।",
+      "en": "Monks of the Ramakrishna Order led by Swami Vivekananda began living at Belur Math on the Hooghly, today the headquarters of the Ramakrishna Math and Mission.",
+      "source": "India On This Day; Observer Voice"
     },
     {
       "year": "1900",
-      "en": "American statesman and diplomat John Hay announces the Open Door Policy to promote trade with China.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "अमेरिकी विदेश मंत्री जॉन हे ने चीन के प्रति 'ओपन डोर पॉलिसी' की घोषणा की, जिससे चीन में सभी देशों को समान व्यापारिक अवसर देने की नीति बनी।",
+      "en": "US Secretary of State John Hay announced the Open Door Policy towards China, calling for equal trading rights for all nations there.",
+      "source": "Wikipedia, January 2"
     },
     {
-      "year": "1900",
-      "en": "Chicago Canal opens.",
-      "source": "Wikipedia (Wikimedia On this day)"
-    },
-    {
-      "year": "1920",
-      "en": "Under the leadership of Attorney General A. Mitchell Palmer (pictured), U.S. Department of Justice agents launched a series of raids against radical leftists and anarchists in more than 30 cities and towns across 23 states.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1905",
+      "hi": "रूस-जापान युद्ध में पोर्ट आर्थर के रूसी नौसैनिक अड्डे का जापान के हाथों पतन हुआ — यह युद्ध का निर्णायक मोड़ था।",
+      "en": "Port Arthur, Russia's naval base in China, fell to Japan in the Russo-Japanese War — a decisive turning point in the conflict.",
+      "source": "USA Today, January 2"
     },
     {
       "year": "1920",
-      "en": "The second Palmer Raid, ordered by the US Department of Justice, results in 6,000 suspected communists and anarchists being arrested and held without trial.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "अमेरिकी न्याय विभाग के दूसरे 'पामर रेड' में लगभग 6,000 संदिग्ध कम्युनिस्टों और अराजकतावादियों को बिना मुकदमे गिरफ्तार किया गया।",
+      "en": "The second Palmer Raid in the United States saw about 6,000 suspected communists and anarchists arrested and held without trial.",
+      "source": "Wikipedia, January 2"
+    },
+    {
+      "year": "1920",
+      "hi": "अमेरिकी लेखक और बायोकेमिस्ट्री के प्रोफेसर आइज़ैक असिमोव का जन्म (निधन 1992) — 'फाउंडेशन' श्रृंखला और रोबोटिक्स के तीन नियमों के लिए प्रसिद्ध।",
+      "en": "Isaac Asimov, writer and professor of biochemistry, best known for the Foundation series and the Three Laws of Robotics, was born (died 1992).",
+      "source": "Wikipedia, January 2"
     },
     {
       "year": "1921",
-      "en": "World premiere of the science fiction play R.U.R. by the Czech writer Karel Čapek in a theater in Hradec Králové.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "hi": "चेक लेखक कारेल चापेक के नाटक 'R.U.R.' का विश्व प्रीमियर हुआ, जिसने दुनिया को 'रोबोट' शब्द दिया।",
+      "en": "Czech writer Karel Capek's play R.U.R. had its world premiere, giving the world the word 'robot'.",
+      "source": "Wikipedia, January 2"
     },
     {
-      "year": "1932",
-      "en": "The Young Brothers engaged in a gun battle resulting in the deaths of six law enforcement officers; the worst single killing of US police officers in the 20th century.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1930",
+      "hi": "स्वतंत्रता सेनानी, पत्रकार और शिक्षा-प्रसारक मौलाना मज़हरुल हक़ का पटना में निधन; उनकी 'आशियाना' हवेली स्वतंत्रता सेनानियों को समर्पित थी।",
+      "en": "Maulana Mazharul Haque, freedom fighter, journalist and educationist, died in Patna; his 'Ashiyana' home was dedicated to the freedom struggle.",
+      "source": "The Cognate; Bharat Icons"
     },
     {
-      "year": "1941",
-      "en": "Second World War: Llandaff Cathedral (pictured) in Cardiff, Wales, was severely damaged by German bombing during the Cardiff Blitz.",
-      "source": "Wikipedia (Wikimedia On this day)"
+      "year": "1942",
+      "hi": "द्वितीय विश्व युद्ध में जापानी सेनाओं ने फिलीपींस की राजधानी मनीला पर कब्जा कर लिया।",
+      "en": "Japanese forces captured Manila, the capital of the Philippines, during the Second World War.",
+      "source": "Wikipedia, January 2"
+    },
+    {
+      "year": "1954",
+      "hi": "भारत सरकार ने सर्वोच्च नागरिक सम्मान 'भारत रत्न' और 'पद्म विभूषण' की स्थापना की घोषणा की; पहले भारत रत्न सी. राजगोपालाचारी, एस. राधाकृष्णन और सी. वी. रमन को मिले।",
+      "en": "India instituted its highest civilian awards, the Bharat Ratna and Padma Vibhushan; the first Bharat Ratna went to C. Rajagopalachari, S. Radhakrishnan and C. V. Raman.",
+      "source": "Wikipedia; Observer Voice"
+    },
+    {
+      "year": "1959",
+      "hi": "सोवियत संघ ने लूना-1 (Luna 1) प्रक्षेपित किया — चंद्रमा के पास पहुँचने वाला और सूर्य की परिक्रमा करने वाला पहला मानव-निर्मित यान।",
+      "en": "The Soviet Union launched Luna 1, the first spacecraft to reach the vicinity of the Moon and to enter orbit around the Sun.",
+      "source": "Wikipedia, January 2"
+    },
+    {
+      "year": "1963",
+      "hi": "वियतनाम युद्ध में वियत कांग के लड़ाकों ने आप बाक (Ap Bac) की लड़ाई में बड़ी दक्षिण वियतनामी सेना को हराया।",
+      "en": "In the Vietnam War the Viet Cong won its first major victory, defeating a larger South Vietnamese force at the Battle of Ap Bac.",
+      "source": "Wikipedia, January 2"
+    },
+    {
+      "year": "1971",
+      "hi": "ग्लासगो में रेंजर्स-सेल्टिक मैच के दौरान भगदड़ से 66 फुटबॉल प्रशंसकों की मृत्यु हुई — इसे 'इब्रॉक्स आपदा' (दूसरी) कहा जाता है।",
+      "en": "Sixty-six football fans died in a crush at the Rangers-Celtic match at Ibrox Park, Glasgow — the second Ibrox disaster.",
+      "source": "timeanddate; Wikipedia"
+    },
+    {
+      "year": "1975",
+      "hi": "बिहार के समस्तीपुर में एक नई रेल लाइन के उद्घाटन समारोह में बम विस्फोट हुआ; रेल मंत्री ललित नारायण मिश्र गंभीर रूप से घायल हुए और अगले दिन उनका निधन हो गया।",
+      "en": "A bomb blast at a railway function in Samastipur, Bihar, fatally wounded Railway Minister Lalit Narayan Mishra, who died the next day.",
+      "source": "Wikipedia, January 2"
+    },
+    {
+      "year": "1987",
+      "hi": "'उत्कल केसरी' हरेकृष्ण महताब का निधन — वे ओडिशा के पहले मुख्यमंत्री (1946-50, 1956-61) और हीराकुंड बाँध व भुवनेश्वर राजधानी परियोजना के प्रमुख शिल्पी थे।",
+      "en": "Harekrushna Mahatab, 'Utkal Keshari' and Odisha's first Chief Minister, died; he was a key architect of the Hirakud Dam and the shift of the capital to Bhubaneswar.",
+      "source": "Observer Voice; Times of India"
+    },
+    {
+      "year": "1989",
+      "hi": "नाट्यकर्मी सफदर हाशमी का निधन — 1 जनवरी को गाज़ियाबाद में 'हल्ला बोल' नाटक के मंचन के दौरान हमले में घायल हुए थे; जन नाट्य मंच (JANAM) के संस्थापक थे।",
+      "en": "Street-theatre activist Safdar Hashmi, founder of Jana Natya Manch, died of injuries from an attack during a performance of 'Halla Bol' in Ghaziabad the previous day.",
+      "source": "Observer Voice"
+    },
+    {
+      "year": "2004",
+      "hi": "नासा का 'स्टारडस्ट' यान धूमकेतु वाइल्ड-2 (Wild 2) के पास से गुज़रा और वहाँ की धूल के नमूने इकट्ठे किए, जो बाद में पृथ्वी पर लाए गए।",
+      "en": "NASA's Stardust probe flew past Comet Wild 2 and collected dust samples that were later returned to Earth.",
+      "source": "Wikipedia, January 2"
+    },
+    {
+      "year": "2016",
+      "hi": "पंजाब के पठानकोट वायुसेना स्टेशन पर हुए आतंकी हमले में सात सुरक्षाकर्मी शहीद हुए; सुरक्षा बलों ने कई दिनों तक चले अभियान में हमलावरों को मार गिराया।",
+      "en": "Armed militants attacked the Indian Air Force station at Pathankot, Punjab, killing seven security personnel; the operation lasted several days.",
+      "source": "Observer Voice"
+    },
+    {
+      "year": "2019",
+      "hi": "केरल के सबरीमाला मंदिर में दो महिलाओं ने पहली बार प्रवेश किया, जब अदालत ने महिलाओं पर लगी वर्षों पुरानी रोक हटा दी थी।",
+      "en": "Two Indian women entered the Sabarimala temple in Kerala — the first to do so after courts ended a long-standing ban on women of menstruating age.",
+      "source": "UPI Almanac"
+    },
+    {
+      "year": "2024",
+      "hi": "टोक्यो के हानेडा हवाई अड्डे पर उतरते समय जापान एयरलाइंस के विमान की टक्कर तटरक्षक विमान से हो गई; 5 लोगों की मृत्यु हुई।",
+      "en": "Two aircraft collided on a runway at Haneda Airport in Tokyo when a Japan Airlines jet landed into a coast guard plane, killing five people.",
+      "source": "Wikipedia, January 2"
     }
   ]
 }
